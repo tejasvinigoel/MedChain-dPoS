@@ -111,5 +111,5 @@ Attributes in `Block` class:
 
 ### **Installation**
 ```bash
-git clone https://github.com/tejasvinigoel/blockchaintrial.git
+git clone https://github.com/tejasvinigoel/MedChain-dPoS.git
 pip install -r requirements.txt
